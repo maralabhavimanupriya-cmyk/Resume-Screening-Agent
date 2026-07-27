@@ -1,0 +1,11 @@
+Name: Priya
+
+Education:
+B.E Computer Science
+
+Skills:
+Python
+SQL
+Django
+Git
+Communication

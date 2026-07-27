@@ -1,0 +1,15 @@
+resume-screening-agent/
+│
+├── app.py
+├── parser.py
+├── scorer.py
+├── ranker.py
+├── requirements.txt
+├── jd.txt
+├── output.json
+├── README.md
+│
+└── resumes/
+    ├── resume1.txt
+    ├── resume2.txt
+    └── resume3.txt

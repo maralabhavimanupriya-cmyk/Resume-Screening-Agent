@@ -1,0 +1,10 @@
+Name: Arjun
+
+Education:
+B.Sc IT
+
+Skills:
+Java
+HTML
+CSS
+JavaScript

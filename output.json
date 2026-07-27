@@ -1,0 +1,17 @@
+[
+    {
+        "Name": "Priya",
+        "Resume": "resume2.txt",
+        "Score": 100
+    },
+    {
+        "Name": "Rahul",
+        "Resume": "resume1.txt",
+        "Score": 60
+    },
+    {
+        "Name": "Arjun",
+        "Resume": "resume3.txt",
+        "Score": 0
+    }
+]

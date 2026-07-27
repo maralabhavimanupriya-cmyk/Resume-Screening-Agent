@@ -1,0 +1,10 @@
+Name: Rahul
+
+Education:
+B.E Computer Science
+
+Skills:
+Python
+SQL
+Git
+HTML
